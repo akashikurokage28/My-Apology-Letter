@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Apology To You, My Wifey Akii</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+<canvas id="motes"></canvas>
+
+<div class="wrap">
+
+  <section id="hero">
+    <div class="bg-photo" id="heroPhoto"></div>
+    <span class="eyebrow">a letter under the stars &middot; for Akii</span>
+    <h1>I've been quiet.<br>This is me, <em>showing up</em> again.</h1>
+    <p class="sub">This isn't asking you to feel better right now. It's me, finally listening, out loud, to everything you already told me.</p>
+    <div class="scroll-cue"><div class="stem"></div>scroll, whenever you're ready</div>
+  </section>
+
+  <section id="letter">
+    <div class="kicker-line" style="margin-left:auto;margin-right:auto;"></div>
+    <span class="eyebrow">01 &middot; the letter</span>
+    <p class="intro-copy">Before anything else — the memories, the song, all of it — I wanted to just say this plainly. Open it when you're ready.</p>
+    <div class="envelope-stage">
+      <div class="envelope" id="envelope">
+        <div class="body-panel"></div>
+        <div class="letter-peek"></div>
+        <div class="flap"></div>
+        <div class="seal">A</div>
+      </div>
+      <div class="envelope-hint" id="envelopeHint">tap the envelope to open</div>
+    </div>
+
+    <div class="letter-sheet" id="letterSheet">
+      <div class="to">Akii,</div>
+      <p>I need to say this plainly, because you told me plainly, and you deserve the same back — no pretty words wrapped around it this time.</p>
+      <p>You told me you'd share your pain, your frustration, the things weighing on you — and I'd be there physically, but not actually listening. You told me I fell asleep during the time that was supposed to be ours. You told me you kept finding ways to make time for us, kept trying, long after it stopped feeling like I was trying back, until it started costing you your own motivation to keep showing up. You told me you're pulling away now, and that you don't fully believe what I say anymore, because I've been full of words I didn't back up with anything. You told me I didn't listen to your advice, didn't take your guidance seriously, like it didn't matter that it came from you. You told me I never gave you, or us, the proper time we needed.</p>
+      <p>I'm not going to explain any of that away. Not with stress, not with pressure, not with anything. Whatever I was carrying, it never should have cost you this much. You were right to notice all of it, and you were right to feel exactly what you felt — tired, drained, unheard, unmotivated. That wasn't in your head. That was me.</p>
+      <p>I thought I was giving you the love you deserved. I wasn't. I leaned on you for support I never gave back in equal measure, and that's exactly what wore you down. I let my words do the work my actions should have been doing. That's on me, fully, with no defense attached.</p>
+      <p>You told me you don't want to lose me, and that you don't want to make a mistake by staying. I'm not going to use that against you, and I'm not going to ask you to just take my word for it, not after everything I just said about my word not meaning enough lately. I just want you to know I heard you. All of it. Hearing isn't the same as changing, so I'm not asking you to feel better yet. I'm asking for the chance to actually show it — staying present, staying awake for you, listening when it's hard to hear, making real time for us instead of leftover time.</p>
+      <p>I'm sorry, Akii. Not the version of sorry that asks you to feel better right now, just the version that means I see exactly what I did, and I'm done looking away from it. I love you, and I know that word alone isn't going to fix anything. So here's the only promise I'm making: not more words, just proof, starting now.</p>
+      <div class="sign">— Your Husband Akii</div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="head reveal">
+      <span class="eyebrow" style="text-align:center;display:block;">02 &middot; some of the stars in between</span>
+      <h2>Every one of these, I remember.</h2>
+      <p>Little proof that even from far away, we've been building something real.</p>
+    </div>
+    <div class="path-wrap" id="pathWrap">
+      <svg viewBox="0 0 2 1000" preserveAspectRatio="none"><path id="pathLine" d="M1,0 L1,1000"/></svg>
+      <div id="nodes"></div>
+    </div>
+  </section>
+
+  <section id="music">
+    <div class="bgphotos" id="bgPhotos"></div>
+    <div class="veil"></div>
+    <div class="fall-layer" id="fallLayer"></div>
+    <div class="player">
+      <span class="eyebrow">03 &middot; our song</span>
+      <div class="vinyl" id="vinyl"></div>
+      <div class="song-meta" id="songMeta">waiting for the track</div>
+      <div class="song-title" id="songTitle">Our Song</div>
+      <div class="lyric-stage" id="lyricStage"></div>
+      <div class="player-controls">
+        <button class="play-btn" id="playBtn" aria-label="play">
+          <svg id="playIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <div class="preview-pill" id="previewPill">preview mode &middot; add the real song to finish this</div>
+      <audio id="audioEl" preload="none"></audio>
+    </div>
+  </section>
+
+  <section id="closing">
+    <span class="eyebrow">04 &middot; One more thing</span>
+    <div class="tap-card" id="tapCard">
+      <div class="label">Tap here</div>
+      <h3>If you're still reading this far</h3>
+    </div>
+    <div class="reveal-block" id="revealBlock">
+      <div class="final-photo"><img src="" id="finalPhoto" alt=""></div>
+      <p class="final-line">I'm not asking you to pretend this didn't hurt, or to just take my word that I've changed. I'm asking for the chance to prove it — to actually listen, to actually show up, to stop leaning on you without giving back. I see it clearly now, and I'm not looking away again.</p>
+      <div class="final-sign">Every star above was one of ours. I'm sorry, Akii. I'm here.</div>
+    </div>
+  </section>
+
+  <footer>Made quietly and with love, for Akii</footer>
+</div>
+
+<div class="burst" id="burst"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
